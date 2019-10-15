@@ -10,13 +10,13 @@ Coverage  | Package
 ![P/Invokes](https://img.shields.io/badge/Gdi32-9/810-red.svg) | [Gdi32](https://www.nuget.org/packages/PInvoke.Gdi32)
 ![P/Invokes](https://img.shields.io/badge/Hid-9/44-red.svg) | [Hid](https://www.nuget.org/packages/PInvoke.Hid)
 ![P/Invokes](https://img.shields.io/badge/ImageHlp-2/131-red.svg) | [ImageHlp](https://www.nuget.org/packages/PInvoke.ImageHlp)
-![P/Invokes](https://img.shields.io/badge/Kernel32-155/1324-red.svg) | [Kernel32](https://www.nuget.org/packages/PInvoke.Kernel32)
+![P/Invokes](https://img.shields.io/badge/Kernel32-153/1324-red.svg) | [Kernel32](https://www.nuget.org/packages/PInvoke.Kernel32)
 ![P/Invokes](https://img.shields.io/badge/Magnification-10/19-orange.svg) | [Magnification](https://www.nuget.org/packages/PInvoke.Magnification)
 ![P/Invokes](https://img.shields.io/badge/MSCorEE-7/121-red.svg) | [MSCorEE](https://www.nuget.org/packages/PInvoke.MSCorEE)
 ![P/Invokes](https://img.shields.io/badge/Msi-3/168-red.svg) | [Msi](https://www.nuget.org/packages/PInvoke.Msi)
 ![P/Invokes](https://img.shields.io/badge/NCrypt-24/82-red.svg) | [NCrypt](https://www.nuget.org/packages/PInvoke.NCrypt)
 ![P/Invokes](https://img.shields.io/badge/NetApi32-3/294-red.svg) | [NetApi32](https://www.nuget.org/packages/PInvoke.NetApi32)
-![P/Invokes](https://img.shields.io/badge/NTDll-4/2215-red.svg) | [NTDll](https://www.nuget.org/packages/PInvoke.NTDll)
+![P/Invokes](https://img.shields.io/badge/NTDll-3/2215-red.svg) | [NTDll](https://www.nuget.org/packages/PInvoke.NTDll)
 ![P/Invokes](https://img.shields.io/badge/Ole32-3/546-red.svg) | [Ole32](https://www.nuget.org/packages/PInvoke.Ole32)
 ![P/Invokes](https://img.shields.io/badge/Psapi-4/20-red.svg) | [Psapi](https://www.nuget.org/packages/PInvoke.Psapi)
 ![P/Invokes](https://img.shields.io/badge/SetupApi-5/492-red.svg) | [SetupApi](https://www.nuget.org/packages/PInvoke.SetupApi)
@@ -26,4 +26,6 @@ Coverage  | Package
 ![P/Invokes](https://img.shields.io/badge/Userenv-2/49-red.svg) | [Userenv](https://www.nuget.org/packages/PInvoke.Userenv)
 ![P/Invokes](https://img.shields.io/badge/UxTheme-4/84-red.svg) | [UxTheme](https://www.nuget.org/packages/PInvoke.UxTheme)
 ![P/Invokes](https://img.shields.io/badge/WtsApi32-6/49-red.svg) | [WtsApi32](https://www.nuget.org/packages/PInvoke.WtsApi32)
+
+Produced for v0.6.1 (9bf33aeecb94af8830e09c65037a501498da6ec4)
 
