@@ -1,3 +1,5 @@
+# P/Invoke coverage report
+
 Coverage  | Package
 ----------|--------
 ![P/Invokes](https://img.shields.io/badge/AdvApi32-34/660-red.svg) | [AdvApi32](https://www.nuget.org/packages/PInvoke.AdvApi32)
